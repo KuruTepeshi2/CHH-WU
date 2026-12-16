@@ -11,3 +11,11 @@ Chương 3
 - HIDS: phá hiện tấn công trong máy, NIDS: phát hiện tấn công trong mạng
 
 - 
+
+Chương 4
+
+- SSH Và Telnet đều là giao thức điều khiển từ xa, chỉ khác là SSH mã hóa thông tin còn Telnet thì không mã hóa
+
+- HoneyWall là máy chủ kiểm soát và phần tích, honetpot thì là nơi dụ các hacker
+
+- Honeywall gen I hoạt động ở tầng 3. dễ bị phát hiện vì cóp địa chỉ IP. Honetwall gen 2 và 3 thì ở tầng 21
