@@ -22,3 +22,8 @@ Chương 4
 
 
 <img width="262" height="432" alt="image" src="https://github.com/user-attachments/assets/1e1396bf-e973-4467-bf70-2d1265d24ff7" />
+
+<img width="305" height="966" alt="image" src="https://github.com/user-attachments/assets/02769227-5c44-4cd8-a803-f2882f254111" />
+
+<img width="410" height="950" alt="image" src="https://github.com/user-attachments/assets/5fa2e19c-06a7-4443-9103-bb72a3e7de94" />
+
