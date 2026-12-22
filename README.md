@@ -27,3 +27,26 @@ Chương 4
 
 <img width="410" height="950" alt="image" src="https://github.com/user-attachments/assets/5fa2e19c-06a7-4443-9103-bb72a3e7de94" />
 
+1 C
+2 D
+3 D
+4 A
+5 A
+
+6 B
+7 D
+8 B
+9 C
+10 A
+
+11 B
+12 C
+13 A
+14 C
+15 B
+
+16 A
+17 B
+18 A
+19 A
+20 A
