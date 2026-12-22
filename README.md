@@ -19,3 +19,6 @@ Chương 4
 - HoneyWall là máy chủ kiểm soát và phần tích, honetpot thì là nơi dụ các hacker
 
 - Honeywall gen I hoạt động ở tầng 3. dễ bị phát hiện vì cóp địa chỉ IP. Honetwall gen 2 và 3 thì ở tầng 21
+
+
+<img width="262" height="432" alt="image" src="https://github.com/user-attachments/assets/1e1396bf-e973-4467-bf70-2d1265d24ff7" />
